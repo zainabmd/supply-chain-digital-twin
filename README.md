@@ -120,11 +120,9 @@ src/
   twin.py, pipeline.py                      twin engine, task registry and local runner
 sql/staging/, sql/marts/                    SQL models
 dashboard/app.py, components/, views/       8-page Streamlit dashboard
-docs/ARCHITECTURE.md, DATA_DICTIONARY.md, screenshots/
+docs/screenshots/
 tests/                                      16 tests (unit, LP, Monte Carlo, SLSQP, DAG wiring, warehouse)
 ```
-More detail: [Architecture](docs/ARCHITECTURE.md) · [Data dictionary](docs/DATA_DICTIONARY.md).
-
 ## Limitations
 - All data is simulated. Results show what the method can do, not facts about a real company.
 - The warehouse runs on DuckDB. The SQL is written to also suit Snowflake, but no Snowflake connection is
@@ -133,8 +131,5 @@ More detail: [Architecture](docs/ARCHITECTURE.md) · [Data dictionary](docs/DATA
 - Safety stock is optimised one DC at a time, not across the whole network at once.
 
 ---
-**Series:** [2023 · E-commerce analytics (Power BI)](../ecommerce-analytics-powerbi) → [2024 · SaaS revenue & churn (dbt + Tableau)](../project2_saas_churn_analytics)
-→ **2025 · Supply-chain digital twin** → [2026 · Real-time fraud intelligence](../project4_fraud_detection)
-
 *Synthetic data. Company, supplier and facility names are illustrative. Geography and disruption events are
 based on public 2023–24 events.*
